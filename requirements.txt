@@ -1,0 +1,7 @@
+streamlit
+tensorflow
+pillow
+numpy
+transformers
+torch
+torchvision
